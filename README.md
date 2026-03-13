@@ -1,0 +1,2 @@
+# infotec
+Repositorio de práctica
